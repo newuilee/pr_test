@@ -1,0 +1,106 @@
+{
+  "name": "김코딩 - 개발자 개인 브랜딩 사이트",
+  "short_name": "김코딩",
+  "description": "바이브 코딩과 커피챗을 통해 함께 성장하는 개발자 김코딩의 포트폴리오",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "categories": ["portfolio", "developer", "coding"],
+  "lang": "ko",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "assets/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/screenshot-desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "데스크톱 버전 스크린샷"
+    },
+    {
+      "src": "assets/screenshot-mobile.png",
+      "sizes": "375x812",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "모바일 버전 스크린샷"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "바이브 코딩",
+      "short_name": "바이브 코딩",
+      "description": "바이브 코딩 페이지로 이동",
+      "url": "/#vibe-coding",
+      "icons": [
+        {
+          "src": "assets/shortcut-vibe-coding.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "커피챗 요청",
+      "short_name": "커피챗",
+      "description": "커피챗 요청 페이지로 이동",
+      "url": "/#contact",
+      "icons": [
+        {
+          "src": "assets/shortcut-coffee-chat.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "포트폴리오",
+      "short_name": "포트폴리오",
+      "description": "포트폴리오 페이지로 이동",
+      "url": "/#portfolio",
+      "icons": [
+        {
+          "src": "assets/shortcut-portfolio.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://kimcoding.dev/manifest.json"
+    }
+  ],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+}

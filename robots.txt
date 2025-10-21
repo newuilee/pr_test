@@ -1,0 +1,33 @@
+# Robots.txt for 개인 브랜딩 웹사이트
+# https://kimcoding.dev
+
+User-agent: *
+Allow: /
+
+# Sitemap 위치
+Sitemap: https://kimcoding.dev/sitemap.xml
+
+# 크롤링 지연 시간 (선택사항)
+Crawl-delay: 1
+
+# 특정 디렉토리 제외 (필요한 경우)
+# Disallow: /admin/
+# Disallow: /private/
+
+# 특정 파일 제외
+Disallow: *.pdf$
+Disallow: *.doc$
+Disallow: *.docx$
+
+# 검색 엔진별 특별 설정
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: DaumBot
+Allow: /
